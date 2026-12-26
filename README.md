@@ -107,6 +107,7 @@
 | Project | Description | Stack | Status |
 |--------|-------------|-------|--------|
 | 🔍 **TokenLens** | AI spend analytics & waste intelligence dashboard. Ingests API usage logs, classifies prompts by task type, scores them for cost efficiency, and surfaces where expensive models are used for trivial tasks. | React • FastAPI • Claude API • PostgreSQL | 🟡 In Progress |
+| **[Traffix](https://github.com/utkarshpatil02/Smart-Traffix-Monitoring-System)** | Final-year traffic safety project. Upload junction videos, track vehicles, replay annotated footage, and review near-miss flags and risk forecasts. | Python, FastAPI, Streamlit, YOLOv8, ByteTrack, XGBoost | Final-year project |
 
 </div>
 
